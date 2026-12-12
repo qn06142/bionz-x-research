@@ -70308,6 +70308,9 @@
     "notes/2026-12-08-multibody-liro-cc-and-zerotouch-learnings.md": [
       "platform-multidevice"
     ],
+    "notes/2026-12-12-zve10-dwc3-superspeed-saturation.md": [
+      "usb-composite"
+    ],
     "notes/README.md": [
       "platform-multidevice"
     ],

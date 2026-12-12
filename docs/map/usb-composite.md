@@ -4,7 +4,7 @@
 
 - **Scope:** Live-view sources, UVC/PTP gadget infrastructure, the shared UVC+PTP module, native hooks and CPU barriers, composite enumeration, teardown, PTP live view and the Track B roadmap up to Run A.
 - **Evidence span:** see record index; last reviewed 2026-11-22.
-- **Deep review:** 0 of 164 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
+- **Deep review:** 0 of 165 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
 - **Status legend:** PHYSICAL = observed on the camera/host; OFFLINE = disassembly, Unicorn or static proof; INFERENCE = argued from evidence, not observed directly; RETRACTED/REFUTED = do not rely on, kept to prevent re-derivation.
 
 The evidence records are authoritative; follow the links before acting on a claim.
@@ -139,7 +139,7 @@ Current knowledge:
 - **C02** `OFFLINE` The ZV-E10 2.03 reference UVC stack (device node, gadget callback ABI, registration, quiescence, endpoint contract) was decoded and assembled into a composite kernel module with verified symbols. ([E0134](../evidence/0134-zve10-v203-reference-uvc-stack-and-jpeg-path.md), [E0135](../evidence/0135-uvc-port-device-node-and-gadget-callback-abi.md), [E0136](../evidence/0136-uvc-registration-quiescence-and-endpoint-contract.md), [E0139](../evidence/0139-uvc-composite-module-assembly-and-symbol-verification.md), [E0316](../evidence/0316-zve10-uvc-chain-inventory-and-a6400-enablement.md), [E0317](../evidence/0317-zve10-uvc-descriptor-byte-crosscheck.md), [E0319](../evidence/0319-zve10-usbg-video-ioctl-buffer-contract.md), [E0320](../evidence/0320-zve10-devno-usb-video-node-and-guest-usb-video-contract.md))
 - **C16** `OFFLINE` The declared ZV-E10 -> a6400 UVC enablement manifest and overlay plan are fail-closed and data-only (blocked). ([E0321](../evidence/0321-zve10-uvc-enablement-manifest.md), [E0322](../evidence/0322-zve10-uvc-overlay-plan.md))
 
-## Record index (164 files)
+## Record index (165 files)
 
 Extracted from the files themselves: title, first date, and up to two lines that mention a correction, retraction or supersession. Every file under `docs/evidence/` belongs to at least one area.
 
@@ -309,3 +309,4 @@ Extracted from the files themselves: title, first date, and up to two lines that
 | [E0352](../evidence/0352-offline-teardown-soft-disconnect-fix.md) | 2026-11-11 | Teardown root cause and clean soft-disconnect fix (offline, Unicorn-proven) |  |  |
 | [E0353](../evidence/0353-run-a-teardown-success.md) | 2026-11-11 | Run A physical success: unconfigure-first soft-disconnect returns the camera to Mass Storage without a battery pull |  | corrected in `camera-daemon/src/main.c`; rebuilt daemon 629,592 B, SHA-256 `95cc3cf3…9752a`** (host tests 399/399). |
 | [E0407](../evidence/0407b1-tree-deepcopy-and-udc-abi.md) | 2026-11-12 | DWC3/gadgetcore soft-connect ABI and native per-speed descriptor-tree ABI |  | Correction to E0405ab/E0407a:** the device-descriptor record selection is `speed 3 (HIGH) -> root+0x00`, `speed 5 (SUPER) -> root+0x20`, **else (FULL) -> root+0x10**. E0407a's table (`3 -> root+0x10`) is inverted, and it… / Correction:** E0405ab/E0407a state `3 -> root+0x10` for the device descriptor. |
+| [2026-12-12-zve10-dwc3-superspeed-saturation.md](../evidence/notes/2026-12-12-zve10-dwc3-superspeed-saturation.md) | 2026-12-12 | 12-12: ZV-E10 DWC3 Bare-Metal USB 3.0 & UVC SuperSpeed Saturation (`432 MB/s`) |  |  |

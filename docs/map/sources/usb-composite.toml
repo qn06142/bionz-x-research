@@ -18,6 +18,7 @@ records = [
   "E0319-E0322",
   "E0339-E0353",
   "E0407:b1",
+  "notes/2026-12-12-zve10-dwc3-superspeed-saturation.md",
 ]
 
 [[entity]]

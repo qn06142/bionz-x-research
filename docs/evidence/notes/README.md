@@ -13,3 +13,4 @@ that area's record index. A numbered record supersedes a note on the same subjec
 | [ILCE-7RM3A QEMU boot profile](ilce-7rm3a-qemu.md) | [platform-multidevice](../../map/platform-multidevice.md) |
 | [a6400 menu inventory](a6400-menu-inventory.md) | [menu-touch-ui](../../map/menu-touch-ui.md) |
 | [2026-12-08 multi-body LIRO CC & zero-touch learnings](2026-12-08-multibody-liro-cc-and-zerotouch-learnings.md) | [platform-multidevice](../../map/platform-multidevice.md) |
+| [2026-12-12 ZV-E10 DWC3 SuperSpeed & UVC saturation](2026-12-12-zve10-dwc3-superspeed-saturation.md) | [usb-composite](../../map/usb-composite.md) |
